@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:003300,50:00aa00,100:00ff00&height=200&section=header&text=%3E_%20Awan&fontSize=60&fontColor=00ff00&animation=twinkling&desc=root%40hackbox%20~%20%23&descSize=22&descAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:330066,50:6600cc,100:9900ff&height=200&section=header&text=%3E_%20Awan&fontSize=60&fontColor=cc33ff&animation=twinkling&desc=root%40hackbox%20~%20%23&descSize=22&descAlignY=70" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Hack&weight=700&size=30&duration=4000&pause=500&color=00FF00&center=true&vCenter=true&width=700&lines=Security-Oriented+Backend+Engineer;REST+API+Developer;Auth+Explorer;Build.+Break.+Secure.;Hack+The+Planet!;root%40Awan%3A~%23+" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Hack&weight=700&size=30&duration=4000&pause=500&color=9900FF&center=true&vCenter=true&width=700&lines=Security-Oriented+Backend+Engineer;REST+API+Developer;Auth+Explorer;Build.+Break.+Secure.;Hack+The+Planet!;root%40Awan%3A~%23+" />
 </p>
 
 <p align="center">
